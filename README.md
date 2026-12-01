@@ -19,6 +19,14 @@ make
 ./allswap-validator ton EQA8WnB7j8q1k9wL_example_address_48_chars_long12
 ```
 
+## Optional `urlscan.io` Phishing-Domain Lookup
+
+Before approving a Web3 swap or dApp payout URL, operators can optionally query `urlscan.io`'s public Search API v1 using the included zero-dependency helper:
+
+```sh
+python3 scripts/urlscan_domain_check.py allswap.io
+```
+
 ## NetBSD pkgsrc Packaging
 
 The `pkgsrc/` directory contains the standard NetBSD package files:
