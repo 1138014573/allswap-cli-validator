@@ -1,0 +1,24 @@
+NAME="allswap-cli-validator"
+VERSION=1.2.0
+RELEASE=1
+LICENSE="MIT"
+CATEGORY="Security Utils"
+SUMMARY="Lightweight C99 CLI for offline multi-chain address & memo validation"
+DESCRIPTION="Zero-dependency C99 command-line utility for deterministic offline
+validation of cryptocurrency address formats, checksums, and exchange
+memo/destination-tag requirements across major networks."
+HOMEPAGE="https://github.com/1138014573/allswap-cli-validator"
+SRC_URI="${HOMEPAGE}/archive/refs/tags/v${VERSION}.tar.gz"
+SRC_DIR="allswap-cli-validator-${VERSION}"
+
+src_compile() {
+	lndirs
+	cd ${B}
+	cygmake CC=gcc CFLAGS="${CFLAGS} -std=c99 -Wall -Wextra"
+}
+
+src_install() {
+	cd ${B}
+	cyginstall PREFIX=/usr
+	dodoc README.md LICENSE
+}
