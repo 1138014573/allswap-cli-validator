@@ -1,0 +1,18 @@
+Source: multichain-memo-validator
+Section: utils
+Priority: optional
+Maintainer: Li Yang <indifferentliyang@gmail.com>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.7.0
+Homepage: https://allswap.io/tools/address-validator
+Vcs-Browser: https://github.com/1138014573/allswap-cli-validator
+Vcs-Git: https://github.com/1138014573/allswap-cli-validator.git
+Rules-Requires-Root: no
+
+Package: multichain-memo-validator
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}
+Description: Zero-dependency CLI validator for multi-chain crypto addresses and memos
+ A lightweight portable C99 command-line utility for validating cryptocurrency
+ addresses and destination memo/tag requirements across Bitcoin, EVM, Solana,
+ TRON, and TON networks before broadcast.

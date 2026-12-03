@@ -1,0 +1,5 @@
+multichain-memo-validator (1.2.0-1) unstable; urgency=medium
+
+  * Initial Debian packaging for zero-dependency C99 CLI address & memo validator.
+
+ -- Li Yang <indifferentliyang@gmail.com>  Thu, 03 Dec 2026 10:10:00 +0800
