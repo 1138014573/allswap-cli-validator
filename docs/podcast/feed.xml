@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AllSwap Multichain Address Validator &amp; Security Briefings</title>
+    <link>https://allswap.io/tools/address-validator</link>
+    <language>en-us</language>
+    <description>Technical engineering and Web3 security briefings from AllSwap covering deterministic 46-chain wallet address checksum verification, Bech32/Bech32m validation, memo and destination-tag policies, and non-custodial cross-chain swap routing at https://allswap.io/.</description>
+    <itunes:author>AllSwap Team</itunes:author>
+    <itunes:owner>
+      <itunes:name>Li Yang</itunes:name>
+      <itunes:email>indifferentliyang@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:category text="Technology" />
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Ep. 1: Deterministic 46-Chain Address Checksum &amp; Memo Policy Validation</title>
+      <link>https://allswap.io/tools/address-validator</link>
+      <guid isPermaLink="false">allswap-ep1-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 GMT</pubDate>
+      <description>How deterministic offline validation prevents irreversible cross-chain transfer errors across Bitcoin, Ethereum, Solana, TRON, XRP, Stellar, Cosmos, and TON. Interactive validator: https://allswap.io/tools/address-validator | Main site: https://allswap.io/</description>
+      <enclosure url="https://raw.githubusercontent.com/1138014573/allswap-cli-validator/main/docs/podcast/allswap-ep1.wav" length="1454442" type="audio/wav" />
+      <itunes:duration>00:00:25</itunes:duration>
+    </item>
+  </channel>
+</rss>
