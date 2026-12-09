@@ -1,0 +1,29 @@
+name: Release macOS Universal Binary
+
+on:
+  push:
+    tags:
+      - 'v*-macos'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-macos:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile macOS Universal Binary (arm64 + x86_64)
+        run: |
+          mkdir -p dist/AllSwapValidator
+          clang -O2 -Wall -Wextra -std=c99 -arch arm64 -arch x86_64 allswap-validator.c -o dist/AllSwapValidator/allswap-validator
+          cp README.md dist/AllSwapValidator/
+          file dist/AllSwapValidator/allswap-validator
+          (cd dist && zip -r allswap-validator-0.1.0-macos-universal.zip AllSwapValidator)
+      - name: Publish GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v0.1.0-macos
+          name: AllSwap Validator v0.1.0 (macOS Universal)
+          files: dist/allswap-validator-0.1.0-macos-universal.zip
